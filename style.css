@@ -196,3 +196,8 @@ dl.spec strong{color:var(--pine)}
   .faq-item p{padding-left:0}
   table.cost th,table.cost td{padding:14px 16px}
 }
+
+/* イラスト */
+.hero-figure{margin:40px 0 0}
+.hero-figure img,.section-figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--rule)}
+.section-figure{margin:0 0 40px}
