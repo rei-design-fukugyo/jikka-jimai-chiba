@@ -1,0 +1,198 @@
+/* 実家じまい千葉 共通CSS */
+:root{
+  --paper:#F9F6F0;
+  --paper-soft:#F2EDE3;
+  --card:#FFFFFF;
+  --pine:#1E3A2F;
+  --pine-light:#2C4F41;
+  --pine-pale:#EEF3F0;
+  --ochre:#9B763B;
+  --ochre-light:#C9B182;
+  --ochre-pale:#F7F1E5;
+  --ink:#242926;
+  --muted:#555C58;
+  --rule:#DCD5C8;
+  --caution:#7A3329;
+  --caution-pale:#FAF2F0;
+  --caution-border:#D9B6B0;
+}
+*{box-sizing:border-box}
+html{font-size:16px;scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{
+  margin:0;
+  font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  font-size:16px;
+  line-height:1.85;
+  color:var(--ink);
+  background:var(--paper);
+}
+a{color:var(--pine)}
+img{max-width:100%}
+.wrap{max-width:1024px;margin:0 auto;padding:0 20px}
+.wrap-narrow{max-width:896px;margin:0 auto;padding:0 20px}
+.mincho{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.04em}
+
+/* ヘッダー */
+.site-header{background:var(--card);border-bottom:1px solid var(--rule)}
+.header-inner{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding-top:20px;padding-bottom:20px}
+.logo{text-decoration:none;display:inline-block}
+.logo-sub{display:block;font-size:13px;color:var(--muted);letter-spacing:.08em;margin-bottom:2px}
+.logo-name{display:block;font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-size:28px;font-weight:600;color:var(--pine);letter-spacing:.14em;line-height:1.3}
+.logo:hover .logo-name{color:var(--pine-light)}
+.site-nav{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px}
+.site-nav a{color:var(--muted);text-decoration:none;padding:4px 0;border-bottom:1px solid transparent}
+.site-nav a:hover{color:var(--pine);border-bottom-color:var(--ochre)}
+
+/* ファーストビュー */
+.hero{border-bottom:1px solid var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(to right,rgba(30,58,47,.04) 1px,transparent 1px),linear-gradient(to bottom,rgba(30,58,47,.04) 1px,transparent 1px);
+  background-size:32px 32px}
+.hero-inner{padding-top:56px;padding-bottom:64px;max-width:760px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.18em;color:var(--ochre);font-weight:500;margin:0 0 20px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--ochre);flex:none}
+h1{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-size:34px;line-height:1.45;font-weight:600;color:var(--pine);margin:0 0 24px}
+.lead{font-size:17px;line-height:1.9;margin:0 0 32px}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;font-size:16px;font-weight:500;text-decoration:none;border-radius:3px;border:1px solid var(--pine);transition:background .2s,color .2s}
+.btn-primary{background:var(--pine);color:var(--paper)}
+.btn-primary:hover{background:var(--pine-light)}
+.btn-secondary{background:var(--card);color:var(--pine)}
+.btn-secondary:hover{background:var(--pine-pale)}
+
+/* セクション */
+.section{padding:64px 0}
+.section-white{background:var(--card)}
+.section + .section{border-top:1px solid var(--rule)}
+.section-head{max-width:680px;margin-bottom:40px}
+.section-kicker{font-size:14px;letter-spacing:.18em;color:var(--ochre);font-weight:500;margin:0 0 10px}
+h2{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-size:28px;line-height:1.45;font-weight:600;color:var(--pine);margin:0 0 14px}
+.section-desc{color:var(--muted);margin:0}
+h3{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;color:var(--pine);line-height:1.5}
+p{margin:0 0 16px}
+
+/* 着手順ステップ */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.step{background:var(--paper);border:1px solid var(--rule);border-radius:3px;padding:22px 18px}
+.step-num{font-family:"Shippori Mincho",serif;font-size:22px;font-weight:600;color:var(--pine);border-bottom:2px solid var(--ochre);display:inline-block;padding-bottom:2px;line-height:1.2;margin-bottom:14px}
+.step h3{font-size:17px;margin:0 0 8px}
+.step p{font-size:15px;color:var(--muted);line-height:1.8;margin:0}
+
+/* 入口カード */
+.entry-card{display:block;background:var(--card);border:2px solid var(--pine);border-radius:3px;padding:36px;text-decoration:none;color:var(--ink);transition:background .2s}
+.entry-card:hover{background:rgba(238,243,240,.5)}
+.entry-badge{display:inline-block;font-size:13px;font-weight:500;color:var(--paper);background:var(--pine);padding:3px 12px;border-radius:3px;margin-bottom:16px}
+.entry-card h3{font-size:26px;margin:0 0 12px}
+.entry-card p{color:var(--muted);margin:0 0 20px}
+.entry-list{list-style:none;margin:0 0 24px;padding:18px 0 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;font-size:15px}
+.entry-list li{display:flex;align-items:center;gap:10px}
+.entry-list li::before{content:"";width:6px;height:6px;background:var(--ochre);flex:none}
+.entry-btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 32px;background:var(--pine);color:var(--paper);font-weight:500;border-radius:3px;border:1px solid var(--pine)}
+.entry-card:hover .entry-btn{background:var(--pine-light)}
+
+/* 費用表 */
+.cost-table-wrap{overflow-x:auto;border-top:2px solid var(--pine);border-bottom:1px solid var(--pine);background:var(--card)}
+table.cost{width:100%;border-collapse:collapse;text-align:left}
+table.cost th{background:var(--paper-soft);font-family:"Shippori Mincho",serif;font-size:17px;font-weight:600;color:var(--pine);padding:16px 24px;border-bottom:1px solid var(--rule);width:50%}
+table.cost td{padding:18px 24px;border-bottom:1px solid var(--rule);font-size:17px;white-space:nowrap}
+table.cost tr:last-child td{border-bottom:none}
+table.cost td.price{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--pine);font-size:18px}
+.note-box{margin-top:22px;background:var(--ochre-pale);border-left:4px solid var(--ochre);padding:16px 20px}
+.note-box p{margin:0}
+.note-box .note-title{font-weight:500}
+.note-box .note-sub{color:var(--muted);font-size:15px;margin-top:4px}
+
+/* パンくず・PR表記 */
+.breadcrumb{background:var(--paper-soft);border-bottom:1px solid var(--rule);font-size:14px;color:var(--muted)}
+.breadcrumb .wrap-narrow{padding-top:10px;padding-bottom:10px}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.breadcrumb a:hover{color:var(--pine);text-decoration:underline}
+.breadcrumb .sep{margin:0 8px;color:rgba(85,92,88,.7)}
+.breadcrumb .current{color:var(--pine);font-weight:500}
+.pr-label{display:inline-block;font-size:13px;color:var(--muted);border:1px solid var(--rule);background:var(--card);padding:3px 12px;border-radius:3px;margin:0 0 24px}
+.page-hero{border-bottom:1px solid var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(to right,rgba(30,58,47,.04) 1px,transparent 1px),linear-gradient(to bottom,rgba(30,58,47,.04) 1px,transparent 1px);
+  background-size:32px 32px}
+.page-hero-inner{padding-top:44px;padding-bottom:52px}
+.page-hero .lead{margin-bottom:0;max-width:720px}
+
+/* 情報カード（粗大ごみ・持ち込み） */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.info-card{background:var(--paper);border:1px solid var(--rule);border-radius:3px;padding:26px}
+.info-card-head{display:flex;align-items:center;gap:12px;padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid rgba(30,58,47,.3)}
+.info-card-head .mark{width:32px;height:32px;border-radius:3px;background:var(--pine);color:var(--paper);font-family:"Shippori Mincho",serif;font-size:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.info-card-head h3{font-size:20px;margin:0}
+dl.spec{margin:0}
+dl.spec > div{padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid rgba(220,213,200,.8)}
+dl.spec > div:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none}
+dl.spec dt{font-size:14px;color:var(--ochre);font-weight:500;margin-bottom:2px}
+dl.spec dd{margin:0;line-height:1.75}
+dl.spec strong{color:var(--pine)}
+.tel{font-family:"Shippori Mincho",serif;font-size:21px;font-weight:600;color:var(--pine);text-decoration:underline;text-decoration-color:rgba(155,118,59,.7);text-underline-offset:4px}
+
+/* 注意枠・制度枠 */
+.caution-box{background:var(--caution-pale);border:1px solid var(--caution-border);border-left:6px solid var(--caution);border-radius:3px;padding:26px 30px;margin-bottom:28px}
+.caution-box h3{font-size:21px;color:var(--caution);margin:0 0 10px}
+.caution-box p{margin:0;line-height:1.9}
+.operator-box{background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:26px 30px}
+.operator-box .operator-title{font-size:15px;font-weight:500;color:var(--pine);border-bottom:1px solid var(--rule);padding-bottom:12px;margin:0 0 18px}
+.operator-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.operator-list li{display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--rule);padding:15px 18px;border-radius:3px;font-family:"Shippori Mincho",serif;font-size:17px;font-weight:500}
+.operator-list li::before{content:"";width:8px;height:8px;background:var(--pine);flex:none}
+.double-box{border:1px solid var(--rule);outline:1px solid rgba(155,118,59,.28);outline-offset:-6px;background:rgba(242,237,227,.8);border-radius:3px;padding:34px}
+.double-box h2{font-size:25px}
+.double-box .emphasis{background:var(--card);border:1px solid var(--rule);padding:14px 18px;border-radius:3px;font-weight:500}
+.double-box .sub{color:var(--muted);font-size:15px;margin-bottom:0}
+
+/* 見積もり */
+.estimate-box{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--pine);border-radius:3px;padding:38px;text-align:center}
+.estimate-box h2{margin-bottom:14px}
+.estimate-box p{max-width:640px;margin:0 auto 28px}
+.estimate-box .btn-row{justify-content:center}
+.estimate-box .btn{flex:1 1 260px;max-width:340px}
+
+/* FAQ */
+.faq{border-top:1px solid rgba(30,58,47,.4)}
+.faq-item{border-bottom:1px solid var(--rule);padding:22px 0}
+.faq-item h3{font-size:18px;margin:0 0 10px}
+.faq-item h3 .q{color:var(--ochre);margin-right:10px}
+.faq-item p{color:var(--muted);margin:0;line-height:1.9;padding-left:34px}
+
+/* 本文ページ（運営者情報など） */
+.prose h2{font-size:23px;margin:40px 0 14px}
+.prose h2:first-child{margin-top:0}
+.prose ul{margin:0 0 16px;padding-left:22px}
+.prose li{margin-bottom:6px}
+.updated{color:var(--muted);font-size:14px}
+
+/* フッター */
+.site-footer{background:var(--pine);color:rgba(249,246,240,.9)}
+.footer-inner{padding-top:44px;padding-bottom:44px}
+.footer-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;padding-bottom:28px;border-bottom:1px solid rgba(249,246,240,.15)}
+.footer-name{font-family:"Shippori Mincho",serif;font-size:20px;color:var(--paper);letter-spacing:.14em;margin:0 0 4px}
+.footer-sub{font-size:13px;color:rgba(249,246,240,.7);margin:0}
+.footer-links{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;margin:0;padding:0;font-size:14px}
+.footer-links a{color:rgba(249,246,240,.85);text-decoration:none}
+.footer-links a:hover{color:var(--ochre-light);text-decoration:underline;text-underline-offset:4px}
+.copyright{font-size:12px;color:rgba(249,246,240,.6);padding-top:22px;margin:0}
+
+/* レスポンシブ */
+@media (max-width:900px){
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  h1{font-size:28px}
+  h2{font-size:24px}
+  .hero-inner{padding-top:40px;padding-bottom:48px}
+  .section{padding:48px 0}
+  .steps{grid-template-columns:1fr}
+  .info-grid{grid-template-columns:1fr}
+  .entry-card{padding:26px 22px}
+  .entry-list{grid-template-columns:1fr}
+  .operator-list{grid-template-columns:1fr}
+  .estimate-box{padding:28px 20px}
+  .double-box{padding:26px 22px}
+  .btn-row .btn{flex:1 1 100%}
+  .faq-item p{padding-left:0}
+  table.cost th,table.cost td{padding:14px 16px}
+}

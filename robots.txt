@@ -1,0 +1,7 @@
+# 実家じまい千葉 robots.txt
+# 注意: ドメインは未確定のため https://jikka-jimai-chiba.com/ を仮置きしています。
+# 正式なドメインが決まったら、下の Sitemap 行のURLを差し替えてください。
+User-agent: *
+Allow: /
+
+Sitemap: https://jikka-jimai-chiba.com/sitemap.xml

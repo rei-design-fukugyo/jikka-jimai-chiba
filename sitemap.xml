@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 注意: ドメインは未確定のため https://jikka-jimai-chiba.com/ を仮置きしています。正式なドメインが決まったら全URLを差し替えてください。 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://jikka-jimai-chiba.com/</loc>
+  </url>
+  <url>
+    <loc>https://jikka-jimai-chiba.com/noda/</loc>
+  </url>
+  <url>
+    <loc>https://jikka-jimai-chiba.com/about/</loc>
+  </url>
+  <url>
+    <loc>https://jikka-jimai-chiba.com/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://jikka-jimai-chiba.com/ad-policy/</loc>
+  </url>
+</urlset>
