@@ -91,7 +91,7 @@ p{margin-bottom:14px}
 strong{color:var(--ink)}
 
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .step{background:var(--card);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
 .section-white .step{background:var(--bg);box-shadow:none;border:1px solid var(--rule)}
 .step-num{font-size:12px;font-weight:800;color:var(--orange);letter-spacing:.1em;margin-bottom:8px}
@@ -207,8 +207,10 @@ strong{color:var(--ink)}
 @media (max-width:640px){
   .section{padding:48px 0}
   .hero{padding:44px 0 40px}
-  .site-nav{gap:14px}
-  .site-nav a{font-size:13px}
+  .header-inner{padding:12px 16px}
+  .logo-name{font-size:16px;white-space:nowrap}
+  .site-nav{gap:12px}
+  .site-nav a{font-size:12.5px;white-space:nowrap}
   .logo-sub{display:none}
   .estimate-box{padding:24px 20px}
   .ad-card{padding:22px 20px}
