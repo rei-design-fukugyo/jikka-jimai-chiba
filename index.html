@@ -28,11 +28,14 @@
       <span class="logo-sub">千葉県の実家じまい・遺品整理の進め方</span>
       <span class="logo-name">実家じまい千葉</span>
     </a>
-    <nav class="site-nav" aria-label="サイト内メニュー">
-      <a href="#steps">着手順</a>
-      <a href="#noda-entry">野田市の実家じまい</a>
-      <a href="#costs">費用の目安</a>
-    </nav>
+    <div class="header-right">
+      <nav class="site-nav" aria-label="サイト内メニュー">
+        <a href="#steps">着手順</a>
+        <a href="#noda-entry"><span class="nav-long">野田市の実家じまい</span><span class="nav-short">野田市</span></a>
+        <a href="#costs">費用の目安</a>
+      </nav>
+      <button type="button" class="font-toggle" id="fontToggle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4l6 16"/><path d="M6.2 14h7.6"/><path d="M19 8v8"/><path d="M15 12h8"/></svg><span id="fontToggleLabel">文字：大</span></button>
+    </div>
   </div>
 </header>
 
@@ -61,31 +64,35 @@
       </div>
       <ol class="steps">
         <li class="step">
-          <span class="step-num">①</span>
+          <div class="step-top"><span class="step-num">STEP ①</span><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span></div>
           <h3>期限のある手続きを確認</h3>
           <p>相続や税務、行政への届出など、期限が定められている手続きを先に確認します。</p>
         </li>
         <li class="step">
-          <span class="step-num">②</span>
+          <div class="step-top"><span class="step-num">STEP ②</span><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M10.9 12.1L21 2"/><path d="M15 8l3 3"/></svg></span></div>
           <h3>貴重品・書類の確保</h3>
           <p>通帳や印鑑、権利証、保険や年金の書類、思い出の品を探して分けて保管します。</p>
         </li>
         <li class="step">
-          <span class="step-num">③</span>
+          <div class="step-top"><span class="step-num">STEP ③</span><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></span></div>
           <h3>残す物・処分する物の仕分け</h3>
           <p>ご家族と相談しながら、引き取る物、手放す物、判断を保留する物に仕分けます。</p>
         </li>
-        <li class="step">
-          <span class="step-num">④</span>
+        <li class="step warm">
+          <div class="step-top"><span class="step-num">STEP ④</span><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span></div>
           <h3>市のごみルールで処分</h3>
           <p>自分で運べる物や粗大ごみは、実家のある市の分別・収集制度を先に利用します。</p>
         </li>
-        <li class="step">
-          <span class="step-num">⑤</span>
+        <li class="step warm">
+          <div class="step-top"><span class="step-num">STEP ⑤</span><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span></div>
           <h3>業者に頼む範囲を決める</h3>
           <p>運び出しが難しい大型家財や残りの整理など、依頼する作業の範囲を絞り込みます。</p>
         </li>
       </ol>
+      <div class="steps-band" aria-hidden="true">
+        <div class="band-self">まずはご自身・ご家族で確認</div>
+        <div class="band-out">ここから市の制度・業者を活用</div>
+      </div>
     </div>
   </section>
 
@@ -125,7 +132,7 @@
         <div class="factor"><span class="num">1</span><h3>残された物の量</h3><p>家電や大型家財が多いほど処分費・人件費が増えます。市の収集で先に減らすと節約になります。</p></div>
         <div class="factor"><span class="num">2</span><h3>搬出のしやすさ</h3><p>2階以上でエレベーターがない、トラックが横付けできない道などは、作業員が増えて割高になりやすいです。</p></div>
         <div class="factor"><span class="num">3</span><h3>依頼する作業の範囲</h3><p>「搬出・処分のみ」か「仕分け・清掃まで込み」かで変わります。見積書の内訳を必ず確認してください。</p></div>
-        <div class="factor"><span class="num">4</span><h3>買取できる品の有無</h3><p>まだ使える家電や骨董品など買取対象があると、作業費から差し引かれる場合があります。</p></div>
+        <div class="factor warm"><span class="num">4</span><h3>買取できる品の有無</h3><p>まだ使える家電や骨董品など買取対象があると、作業費から差し引かれる場合があります。</p></div>
       </div>
       <div class="cost-table-wrap">
         <table class="price-table">
@@ -139,6 +146,13 @@
             <tr><td>4LDK以上・一戸建て</td><td class="price">25万〜60万円以上</td></tr>
           </tbody>
         </table>
+      </div>
+      <div class="cost-range" aria-hidden="true">
+        <div class="cost-range-row"><div class="cost-range-head"><span class="room">1K・1DK</span><span class="amount">3万〜12万円</span></div><div class="range-track"><div class="range-fill" style="left:5%;width:15%"></div></div></div>
+        <div class="cost-range-row"><div class="cost-range-head"><span class="room">2DK・2LDK</span><span class="amount">9万〜25万円</span></div><div class="range-track"><div class="range-fill" style="left:15%;width:26.7%"></div></div></div>
+        <div class="cost-range-row"><div class="cost-range-head"><span class="room">3DK・3LDK</span><span class="amount warm">15万〜40万円</span></div><div class="range-track"><div class="range-fill" style="left:25%;width:41.7%"></div></div></div>
+        <div class="cost-range-row"><div class="cost-range-head"><span class="room">4LDK以上・一戸建て</span><span class="amount warm">25万〜60万円以上</span></div><div class="range-track"><div class="range-fill open" style="left:41.7%;width:58.3%"></div></div></div>
+        <div class="range-scale"><span>0円</span><span>60万円</span></div>
       </div>
       <div class="note-box">
         <p class="note-title">含まれる作業で大きく変わります</p>
@@ -165,5 +179,17 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var btn=document.getElementById('fontToggle');
+  var label=document.getElementById('fontToggleLabel');
+  if(!btn||!label)return;
+  btn.addEventListener('click',function(){
+    var large=document.documentElement.classList.toggle('font-large');
+    btn.setAttribute('aria-pressed',String(large));
+    label.textContent=large?'文字：標準':'文字：大';
+  });
+})();
+</script>
 </body>
 </html>
