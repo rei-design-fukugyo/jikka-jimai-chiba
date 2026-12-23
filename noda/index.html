@@ -29,10 +29,14 @@
       <span class="logo-sub">千葉県の実家じまい・遺品整理の進め方</span>
       <span class="logo-name">実家じまい千葉</span>
     </a>
-    <nav class="site-nav" aria-label="サイト内メニュー">
-      <a href="../#steps">着手順</a>
-      <a href="../#costs">費用の目安</a>
-    </nav>
+    <div class="header-right">
+      <nav class="site-nav" aria-label="サイト内メニュー">
+        <a href="../#steps">着手順</a>
+        <a href="./"><span class="nav-long">野田市の実家じまい</span><span class="nav-short">野田市</span></a>
+        <a href="../#costs">費用の目安</a>
+      </nav>
+      <button type="button" class="font-toggle" id="fontToggle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4l6 16"/><path d="M6.2 14h7.6"/><path d="M19 8v8"/><path d="M15 12h8"/></svg><span id="fontToggleLabel">文字：大</span></button>
+    </div>
   </div>
 </header>
 
@@ -185,8 +189,9 @@
         <h2>野田市で遺品整理を頼む場合の費用相場</h2>
       </div>
       <p>遺品整理の費用は、間取りと物の量、処分方法で大きく変わります。以下は一般的な目安で、実際の金額は見積もりで確認してください。市の粗大ごみ収集や持ち込みで処分できる分を先に減らすと、業者へ頼む範囲を小さくできます。</p>
+      <div class="cost-table-wrap">
       <table class="price-table">
-        <thead><tr><th>間取り</th><th>費用の目安</th></tr></thead>
+        <thead><tr><th scope="col">間取り</th><th scope="col">費用の目安</th></tr></thead>
         <tbody>
           <tr><td>1K・1DK</td><td>3万〜12万円</td></tr>
           <tr><td>2DK・2LDK</td><td>9万〜25万円</td></tr>
@@ -194,6 +199,7 @@
           <tr><td>4LDK以上・一戸建て</td><td>25万〜60万円以上</td></tr>
         </tbody>
       </table>
+      </div>
       <p class="note">※上記は仕分け・搬出・処分を含む場合の一般的な目安です。買取できる品がある場合は差し引かれることがあります。見積もりの際は、作業範囲と処分方法ごとの内訳を確認してください。</p>
     </div>
   </section>
@@ -205,12 +211,12 @@
         <h2>見積もりを取る</h2>
         <p>作業内容や処分方法によって費用は変わるため、<strong>複数社で比較するのがおすすめです</strong>。見積もりの際は、作業範囲と処分方法の内訳を確認してください。</p>
         <div class="ad-card">
-          <span class="ad-pr">PR・広告</span>
           <h3>遺品整理110番（全国対応の業者紹介サービス）</h3>
           <p>全国1,000社以上の加盟店から、地域の業者を手配する紹介サービスです。野田市での対応可否と費用は、見積もり時にご確認ください。</p>
+          <span class="ad-pr">PR・広告</span>
           <div class="btn-row">
             <a class="btn btn-primary" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" rel="nofollow sponsored">遺品整理の見積もりを相談する</a>
-            <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" alt="">
+            <img class="ad-pixel" border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" alt="">
           </div>
           <p class="ad-note">※この窓口は遺品整理の見積もり相談用です。リンク先は広告主のサイトです。</p>
         </div>
@@ -262,7 +268,7 @@
     <div class="wrap narrow">
       <h2>出典</h2>
       <p>本ページの市の制度に関する記載は、野田市公式サイトの情報を2026年12月21日に確認したものです。最新の条件は公式ページでご確認ください。</p>
-      <ul>
+      <ul class="sources-list">
         <li><a href="https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1000600.html">野田市公式サイト：粗大ごみの戸別収集</a></li>
         <li><a href="https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1000602.html">野田市公式サイト：ごみの持ち込み</a></li>
         <li><a href="https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1022022/index.html">野田市公式サイト：一般廃棄物収集運搬許可業者</a></li>
@@ -289,5 +295,17 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var btn=document.getElementById('fontToggle');
+  var label=document.getElementById('fontToggleLabel');
+  if(!btn||!label)return;
+  btn.addEventListener('click',function(){
+    var large=document.documentElement.classList.toggle('font-large');
+    btn.setAttribute('aria-pressed',String(large));
+    label.textContent=large?'文字：標準':'文字：大';
+  });
+})();
+</script>
 </body>
 </html>
