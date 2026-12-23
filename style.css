@@ -201,3 +201,12 @@ dl.spec strong{color:var(--pine)}
 .hero-figure{margin:40px 0 0}
 .hero-figure img,.section-figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--rule)}
 .section-figure{margin:0 0 40px}
+.ad-card{border:1px solid var(--rule);border-radius:3px;background:var(--paper);padding:26px 24px;margin:0 auto 8px;max-width:640px;text-align:left}
+.ad-pr{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--ochre);border:1px solid var(--ochre);border-radius:2px;padding:2px 8px;margin-bottom:12px}
+.ad-card h3{margin:0 0 10px;font-size:19px}
+.ad-card p{margin:0 0 18px}
+.ad-card .btn-row{justify-content:flex-start}
+.ad-note{font-size:13px;color:var(--muted,#666);margin-top:14px}
+.ad-checks{max-width:640px;margin:22px auto 0;text-align:left}
+.ad-checks h3{font-size:16px;margin:0 0 10px}
+.ad-checks ol{margin:0;padding-left:22px;line-height:1.9}
