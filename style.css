@@ -210,3 +210,6 @@ dl.spec strong{color:var(--pine)}
 .ad-checks{max-width:640px;margin:22px auto 0;text-align:left}
 .ad-checks h3{font-size:16px;margin:0 0 10px}
 .ad-checks ol{margin:0;padding-left:22px;line-height:1.9}
+.price-table{width:100%;border-collapse:collapse;margin:22px 0 14px;background:var(--card)}
+.price-table th,.price-table td{border:1px solid var(--rule);padding:12px 16px;text-align:left}
+.price-table th{background:var(--pine);color:var(--paper);font-weight:500}
