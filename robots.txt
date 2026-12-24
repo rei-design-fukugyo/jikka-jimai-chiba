@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rei-design-fukugyo.github.io/jikka-jimai-chiba/sitemap.xml
+Sitemap: https://jikka-jimai-chiba.com/sitemap.xml
