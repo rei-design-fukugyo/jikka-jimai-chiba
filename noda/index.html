@@ -91,7 +91,7 @@
         <span class="pr-label">PR・広告</span>
         <p class="mid-pr-title">自分で運べない・量が多い場合は</p>
         <p class="mid-pr-text">遺品整理110番（全国対応の業者紹介サービス）で、地域の業者へ見積もりを相談できます。野田市での対応可否と費用は、見積もり時にご確認ください。</p>
-        <a class="btn btn-orange mid-pr-btn" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" target="_blank" rel="noopener noreferrer sponsored">遺品整理の見積もりを相談する</a>
+        <a class="btn btn-orange mid-pr-btn" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" target="_blank" rel="noopener noreferrer sponsored" data-affiliate-program="ihin_seiri_110" data-affiliate-position="mid">遺品整理の見積もりを相談する</a>
         <img src="https://www14.a8.net/0.gif?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;opacity:0;pointer-events:none">
       </aside>
 
@@ -231,7 +231,7 @@
           <p>全国1,000社以上の加盟店から、地域の業者を手配する紹介サービスです。野田市での対応可否と費用は、見積もり時にご確認ください。</p>
           <span class="ad-pr">PR・広告</span>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" rel="nofollow sponsored">遺品整理の見積もりを相談する</a>
+            <a class="btn btn-primary" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" target="_blank" rel="noopener noreferrer nofollow sponsored" data-affiliate-program="ihin_seiri_110" data-affiliate-position="bottom">遺品整理の見積もりを相談する</a>
             <img class="ad-pixel" border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" alt="">
           </div>
           <p class="ad-note">※この窓口は遺品整理の見積もり相談用です。リンク先は広告主のサイトです。</p>
@@ -326,9 +326,24 @@
 
 <div class="sp-fixed-cta" id="spFixedCta">
   <span class="sp-fixed-pr">PR</span>
-  <a class="sp-fixed-btn" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" target="_blank" rel="noopener noreferrer sponsored">遺品整理の見積もりを相談する</a>
+  <a class="sp-fixed-btn" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" target="_blank" rel="noopener noreferrer sponsored" data-affiliate-program="ihin_seiri_110" data-affiliate-position="sp_fixed">遺品整理の見積もりを相談する</a>
   <button class="sp-fixed-close" type="button" aria-label="閉じる" onclick="document.getElementById('spFixedCta').remove();document.body.classList.remove('has-sp-cta')">×</button>
 </div>
 <script>if(window.matchMedia('(max-width:720px)').matches)document.body.classList.add('has-sp-cta');</script>
+<script>
+(function(){
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('a[data-affiliate-program]');
+    if(!link||typeof window.gtag!=='function')return;
+    window.gtag('event','affiliate_click',{
+      affiliate_program:link.getAttribute('data-affiliate-program'),
+      link_position:link.getAttribute('data-affiliate-position')||'unknown',
+      link_url:link.href,
+      page_path:window.location.pathname,
+      transport_type:'beacon'
+    });
+  });
+})();
+</script>
 </body>
 </html>
