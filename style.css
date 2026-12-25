@@ -395,3 +395,8 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,summary:focus-visible,in
   .sp-fixed-btn{display:block;text-align:center;background:var(--orange,#F5A623);color:#14313B;font-weight:800;border-radius:999px;padding:14px 20px;text-decoration:none}
   .sp-fixed-close{position:absolute;top:-12px;right:12px;width:28px;height:28px;border-radius:50%;border:1px solid #ddd;background:#fff;color:#888;font-size:16px;line-height:1;cursor:pointer}
 }
+
+/* 電話前確認質問リスト */
+.ad-checks .check-intro{font-size:.9rem;color:var(--ink-soft);margin:0 0 14px;line-height:1.7}
+.check-copy-btn{font:inherit;font-weight:800;color:#fff;background:var(--teal);border:none;border-radius:999px;padding:12px 22px;margin-top:14px;cursor:pointer}
+.check-copy-btn:hover{opacity:.9}
