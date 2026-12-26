@@ -201,6 +201,47 @@
         <h3>資源物だけなら臨時集積所も使えます</h3>
         <p>紙類・ガラスびん・衣類・空き缶・金属類・ペットボトルなどの資源物は、野田市再資源化事業協同組合（西三ケ尾410-2）の臨時集積所へ持ち込めます。受付は月〜金（祝日含む）9時〜11時30分・13時〜16時で、土日・年末年始は不可。住所のわかるものの持参と、種類ごとの分別が必要です。可燃ごみ・不燃ごみ・粗大ごみは搬入できません。</p>
       </div>
+      <div class="note-box" id="disposal-calculator" style="margin-top:22px">
+        <h3>処分費用ミニ計算機</h3>
+        <p>市の粗大ごみ戸別収集と持ち込みで処分できる分だけ、先に金額の目安を出せます。</p>
+        <div style="margin-top:16px">
+          <label for="calcTickets" style="display:block;font-weight:700;margin:14px 0 6px">粗大ごみ処理券（枚） <small style="font-weight:400">1枚550円。必要枚数は申込時に案内されます</small></label>
+          <input id="calcTickets" type="number" min="0" step="1" value="3" inputmode="numeric" style="width:100%;box-sizing:border-box;font:inherit;font-size:1.125rem;padding:10px 12px;border:2px solid var(--rule);border-radius:12px;background:#fff">
+          <label for="calcKg" style="display:block;font-weight:700;margin:14px 0 6px">持ち込む家庭ごみの重さ（kg） <small style="font-weight:400">10kgごとに135円＋消費税、10円未満切り捨て</small></label>
+          <input id="calcKg" type="number" min="0" step="1" value="80" inputmode="numeric" style="width:100%;box-sizing:border-box;font:inherit;font-size:1.125rem;padding:10px 12px;border:2px solid var(--rule);border-radius:12px;background:#fff">
+          <label for="calcMattress" style="display:block;font-weight:700;margin:14px 0 6px">別計量：スプリング入りマットレスの重さ（kg） <small style="font-weight:400">割高で10kgごとに405円＋消費税。上の重さには含めずに入力</small></label>
+          <input id="calcMattress" type="number" min="0" step="1" value="0" inputmode="numeric" style="width:100%;box-sizing:border-box;font:inherit;font-size:1.125rem;padding:10px 12px;border:2px solid var(--rule);border-radius:12px;background:#fff">
+        </div>
+        <div aria-live="polite" style="background:#fff;border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-top:18px;line-height:1.9">
+          <div>処理券：<b id="calcR1"></b></div>
+          <div>持ち込み（通常分）：<b id="calcR2"></b></div>
+          <div>持ち込み（マットレス分）：<b id="calcR3"></b></div>
+          <div>合計の目安 <span id="calcTotal" style="font-size:1.5rem;font-weight:800;color:var(--teal-dark)"></span></div>
+        </div>
+        <p class="sub" style="margin-top:14px">持ち込み受付は月〜金（祝日含む）8時30分〜16時、土日・年末年始は不可。現金のみで、本人か家族のみ・荷下ろしは自分で行います。本人確認書類の提示が必要です。マットレス分と通常分の計量方法は、実際の搬入時に窓口でご確認ください。金額は2026年12月26日に確認した野田市公式情報に基づく目安です。<br>
+        出典：<a href="https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1000602.html" target="_blank" rel="noopener noreferrer">野田市公式サイト「ごみの持ち込み」</a>／<a href="https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1000600.html" target="_blank" rel="noopener noreferrer">粗大ごみ戸別収集</a></p>
+      </div>
+      <script>
+      (function(){
+        var tickets=document.getElementById('calcTickets');
+        var kgInput=document.getElementById('calcKg');
+        var mattress=document.getElementById('calcMattress');
+        if(!tickets||!kgInput||!mattress)return;
+        var yen=function(n){return n.toLocaleString('ja-JP')+'円';};
+        var fee=function(kg,unit){return kg<=0?0:Math.floor((Math.ceil(kg/10)*unit*11)/100)*10;};
+        var num=function(el){var v=parseFloat(el.value);return isFinite(v)&&v>0?v:0;};
+        function calc(){
+          var t=Math.floor(num(tickets));
+          var a=t*550,b=fee(num(kgInput),135),c=fee(num(mattress),405);
+          document.getElementById('calcR1').textContent=yen(a);
+          document.getElementById('calcR2').textContent=yen(b);
+          document.getElementById('calcR3').textContent=yen(c);
+          document.getElementById('calcTotal').textContent=yen(a+b+c);
+        }
+        [tickets,kgInput,mattress].forEach(function(el){el.addEventListener('input',calc);});
+        calc();
+      })();
+      </script>
     </div>
   </section>
 
