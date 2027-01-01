@@ -89,6 +89,8 @@ h1{font-size:clamp(1.75rem,5vw,2.625rem);font-weight:800;line-height:1.4;letter-
 .btn-primary{background:var(--orange);color:var(--ink);box-shadow:0 6px 16px rgba(245,166,35,.35)}
 .btn-primary:hover{background:var(--orange-dark)}
 .btn-secondary{background:#fff;color:var(--teal);border:1.5px solid #BFE0E6}
+.btn-orange{background:var(--orange);color:var(--ink);box-shadow:0 6px 16px rgba(245,166,35,.35)}
+.btn-orange:hover{background:var(--orange-dark)}
 .btn-secondary:hover{border-color:var(--teal)}
 
 /* sections */
@@ -399,3 +401,34 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,summary:focus-visible,in
 .ad-checks .check-intro{font-size:.9rem;color:var(--ink-soft);margin:0 0 14px;line-height:1.7}
 .check-copy-btn{font:inherit;font-weight:800;color:#fff;background:var(--teal);border:none;border-radius:999px;padding:12px 22px;margin-top:14px;cursor:pointer}
 .check-copy-btn:hover{opacity:.9}
+
+/* hero toc / related guide / branch / areas */
+.hero-toc{margin-top:24px;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:16px 20px}
+.hero-toc strong,.hero-toc>p:first-child{font-weight:700}
+.hero-toc ul{margin:8px 0 0;padding-left:1.2em;line-height:1.9}
+.hero-toc a{text-decoration:none}
+.hero-toc a:hover{text-decoration:underline}
+.theme-mini{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.theme-mini a{font-size:.8125rem;font-weight:700;color:var(--teal-dark);background:#fff;border:1.5px solid var(--teal-border);border-radius:999px;padding:8px 14px;text-decoration:none}
+.theme-mini a:hover{border-color:var(--teal);background:var(--teal-soft)}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.area-feature{font-weight:700;color:var(--teal-dark)}
+.area-links{display:flex;gap:8px;flex-wrap:wrap;list-style:none;margin-top:16px}
+.area-links a{display:inline-block;font-size:.8125rem;font-weight:700;color:var(--teal-dark);background:#fff;border:1px solid var(--teal-border);border-radius:999px;padding:6px 12px;text-decoration:none}
+.area-links a:hover{border-color:var(--teal);background:var(--teal-soft)}
+.related-guide{background:#fff}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:18px}
+.related-card{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1.5px solid var(--teal-border);border-radius:16px;padding:18px;transition:transform .15s,box-shadow .15s}
+.related-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.related-card h3{font-size:1rem;color:var(--teal-dark);margin-bottom:6px}
+.related-card p{font-size:.875rem;color:var(--ink-soft);margin:0}
+.neighbor-link{margin-top:16px;font-size:.90625rem}
+.compare-branch{position:relative;background:#fff;border:2px solid var(--orange);border-radius:16px;padding:20px 22px;margin:28px 0;box-shadow:0 4px 16px rgba(20,49,59,.08)}
+.compare-branch .pr-label{display:inline-block;font-size:.72rem;font-weight:700;color:#9A5B00;border:1px solid #9A5B00;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.branch-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.branch-card{border:1.5px solid var(--rule);border-radius:14px;padding:18px;background:var(--bg)}
+.branch-card h3{font-size:1.03125rem;margin-bottom:8px}
+.branch-card p{font-size:.90625rem;color:var(--ink-soft)}
+.sp-fixed-note{display:block;text-align:center;font-size:.68rem;color:var(--muted);margin-top:6px;line-height:1.4}
+@media(max-width:720px){body.has-sp-cta{padding-bottom:124px}}
+@media(max-width:860px){.area-grid,.branch-grid{grid-template-columns:1fr}}
