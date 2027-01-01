@@ -18,10 +18,13 @@
 <meta property="og:image:type" content="image/jpeg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jikka-jimai-chiba.com/images/og-top.jpg">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "運営者情報｜実家じまい千葉", "url": "https://jikka-jimai-chiba.com/about/", "mainEntity": {"@type": "Organization", "name": "実家じまい千葉編集部", "url": "https://jikka-jimai-chiba.com/", "logo": "https://jikka-jimai-chiba.com/images/og-top.jpg", "foundingDate": "2026-12-24", "areaServed": "千葉県"}}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-H5FPXL5S0N"></script>
 <script>
@@ -39,11 +42,14 @@
       <span class="logo-sub">千葉県の実家じまい・遺品整理の進め方</span>
       <span class="logo-name">実家じまい千葉</span>
     </a>
-    <nav class="site-nav" aria-label="サイト内メニュー">
-      <a href="../#steps">着手順</a>
-      <a href="../noda/">野田市の実家じまい</a>
-      <a href="../#costs">費用の目安</a>
-    </nav>
+    <div class="header-right">
+      <nav class="site-nav" aria-label="サイト内メニュー">
+        <a href="../#steps">着手順</a>
+        <a href="../#areas">対応エリア</a>
+        <a href="../#costs">費用の目安</a>
+      </nav>
+      <button type="button" class="font-toggle" id="fontToggle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4l6 16"/><path d="M6.2 14h7.6"/><path d="M19 8v8"/><path d="M15 12h8"/></svg><span id="fontToggleLabel">文字：大</span></button>
+    </div>
   </div>
 </header>
 
@@ -64,14 +70,20 @@
   <section class="section section-white">
     <div class="wrap-narrow prose">
       <h2>サイトの目的</h2>
-      <p>「実家じまい千葉」は、千葉県で実家じまい・遺品整理に直面するご家族に向けて、着手順や市ごとのごみルール、業者選びの注意点を整理して伝えるための情報サイトです。</p>
+      <p>「実家じまい千葉」は、千葉県東葛エリアで実家じまいに向き合う家族のために、実家じまい・遺品整理に直面するご家族に向けて、着手順や市ごとのごみルール、業者選びの注意点を整理して伝えるための情報サイトです。</p>
       <p>何から手を付ければよいか分からない段階で、順番と確認すべき点を落ち着いて見通せることを目指しています。掲載内容は、市の公式情報など確認できる情報源をもとに作成し、制度や料金が変わる可能性があるものについては、最新の公式情報をあわせてご確認ください。</p>
 
       <h2>運営者</h2>
       <p>実家じまい千葉編集部</p>
+      <p>開設日：2026年12月24日／最終更新日：2027年1月1日</p>
+
+      <h2>運営方針</h2>
+      <p>掲載内容は、各自治体の公式サイトや関係機関の公表資料を確認して作成しています。料金・補助金・手続きなどの制度情報は、年1〜2回の見直しに加え、補助金の受付終了や制度変更があった場合は随時更新します。各ページには確認日や出典をできるだけ明記しますので、申し込みや契約の前には、最新の公式情報をあわせてご確認ください。</p>
+      <p>当サイトの情報は、実家じまいを進める際の一般的な判断材料として提供するもので、法律・税務・建築等に関する専門的な助言ではありません。相続登記、税金、解体工事などの最終判断は、自治体の窓口や司法書士・税理士などの専門家へご相談ください。</p>
 
       <h2>お問い合わせ</h2>
-      <p>サイトの内容に関するご質問・ご指摘は、<a href="https://forms.gle/td9XMdcMLGoZaTrL6" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a>からお送りください。返信には数日かかる場合があります。なお、遺品整理の見積もり相談はフォームでは受け付けていません。見積もりをご希望の方は、野田市ページの案内をご覧ください。</p>
+      <p>サイトの内容に関するご質問・ご指摘は、<a href="https://forms.gle/td9XMdcMLGoZaTrL6" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a>からお送りください。返信には数日かかる場合があります。なお、遺品整理の見積もり相談はフォームでは受け付けていません。見積もりをご希望の方は、<a href="../noda/">野田市ページ</a>または<a href="../kashiwa/">柏市ページ</a>の案内をご覧ください。</p>
+      <p>フォームから送信された情報の取り扱いについては、<a href="../privacy/">プライバシーポリシー</a>をご確認のうえでお送りください。</p>
 
       <h2>広告について</h2>
       <p>当サイトにはアフィリエイト広告が含まれる場合があります。詳しくは<a href="../ad-policy/">広告掲載について</a>をご覧ください。</p>
@@ -96,5 +108,17 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var btn=document.getElementById('fontToggle');
+  var label=document.getElementById('fontToggleLabel');
+  if(!btn||!label)return;
+  btn.addEventListener('click',function(){
+    var large=document.documentElement.classList.toggle('font-large');
+    btn.setAttribute('aria-pressed',String(large));
+    label.textContent=large?'文字：標準':'文字：大';
+  });
+})();
+</script>
 </body>
 </html>
