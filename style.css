@@ -1,14 +1,14 @@
 :root{
   --ink:#14313B;
   --ink-soft:#3E5C66;
-  --muted:#5B7A84;
+  --muted:#4D6B75;
   --teal:#0E7C86;
   --teal-dark:#0A5F67;
   --teal-soft:#E3F4F7;
   --teal-border:#CDE6EB;
   --orange:#F5A623;
   --orange-dark:#DE8F0E;
-  --orange-text:#B86E00;
+  --orange-text:#9A5B00;
   --orange-border:#F3D9A8;
   --cream:#FFF7E6;
   --cream-pale:#FFFBF2;
@@ -34,7 +34,6 @@ img{max-width:100%;height:auto;display:block}
 a{color:var(--teal)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .wrap-narrow{max-width:820px;margin:0 auto;padding:0 24px}
-.wrap.narrow{max-width:820px}
 
 /* header */
 .site-header{
@@ -368,7 +367,7 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,summary:focus-visible,in
   .header-inner{padding:12px 16px;gap:8px}
   .logo-name{font-size:1rem}
   .site-nav{gap:8px}
-  .site-nav a{font-size:.75rem;padding:6px 1px}
+  .site-nav a{font-size:.75rem;padding:10px 4px}
   .site-nav .nav-long{display:none}
   .site-nav .nav-short{display:inline}
   .font-toggle{font-size:.75rem;padding:6px 10px;min-height:36px}
@@ -383,7 +382,7 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,summary:focus-visible,in
 
 /* 中盤PRカード・スマホ固定CTA */
 .mid-pr{position:relative;background:#fff;border:2px solid var(--orange,#F5A623);border-radius:16px;padding:20px 22px;margin:28px 0;box-shadow:0 4px 16px rgba(20,49,59,.08)}
-.mid-pr .pr-label{display:inline-block;font-size:.72rem;font-weight:700;color:#B86E00;border:1px solid #B86E00;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.mid-pr .pr-label{display:inline-block;font-size:.72rem;font-weight:700;color:#9A5B00;border:1px solid #9A5B00;border-radius:999px;padding:2px 10px;margin-bottom:8px}
 .mid-pr-title{font-size:1.05rem;font-weight:800;margin:0 0 6px}
 .mid-pr-text{margin:0 0 14px;line-height:1.7}
 .mid-pr-btn{display:inline-block}
@@ -391,9 +390,9 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,summary:focus-visible,in
 @media(max-width:720px){
   body.has-sp-cta{padding-bottom:92px}
   .sp-fixed-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:999;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-top:1px solid #e3ecee;padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(20,49,59,.12)}
-  .sp-fixed-pr{position:absolute;top:-9px;left:16px;background:#fff;color:#B86E00;border:1px solid #B86E00;font-size:.65rem;font-weight:700;border-radius:999px;padding:1px 8px}
+  .sp-fixed-pr{position:absolute;top:-9px;left:16px;background:#fff;color:#9A5B00;border:1px solid #9A5B00;font-size:.72rem;font-weight:700;border-radius:999px;padding:1px 8px}
   .sp-fixed-btn{display:block;text-align:center;background:var(--orange,#F5A623);color:#14313B;font-weight:800;border-radius:999px;padding:14px 20px;text-decoration:none}
-  .sp-fixed-close{position:absolute;top:-12px;right:12px;width:28px;height:28px;border-radius:50%;border:1px solid #ddd;background:#fff;color:#888;font-size:16px;line-height:1;cursor:pointer}
+  .sp-fixed-close{position:absolute;top:-12px;right:12px;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:#fff;color:#888;font-size:16px;line-height:1;cursor:pointer}
 }
 
 /* 電話前確認質問リスト */
