@@ -235,7 +235,7 @@
 <section class="section">
     <div class="wrap-narrow">
       <h2>出典・確認先</h2>
-      <ul class="sources-list"><li><a href="https://www.city.kashiwa.lg.jp/" target="_blank" rel="noopener noreferrer">柏市公式サイト</a>（ブロック塀除却補助・空き家利活用補助の各ページ、2026年12月31日確認）</li><li>建築指導課 <a href="tel:0471671145">04-7167-1145</a>／都市部住宅政策課 <a href="tel:0471671147">04-7167-1147</a></li></ul>
+      <ul class="sources-list"><li><a href="https://www.city.kashiwa.lg.jp/kenchikushido/anshinanzen/disaster/taishin/35.html" target="_blank" rel="noopener noreferrer">柏市公式サイト：危険コンクリートブロック塀等除却工事費補助金</a>（空き家利活用補助のページも参照、2026年12月31日確認）</li><li>建築指導課 <a href="tel:0471671145">04-7167-1145</a>／都市部住宅政策課 <a href="tel:0471671147">04-7167-1147</a></li></ul>
       <p class="sub">本ページは2026年12月31日に確認した公式情報に基づく一般的な整理です。制度や受付状況は変わる場合があるため、申し込み前に公式サイト・窓口で最新の内容をご確認ください。</p>
     </div>
   </section>
@@ -355,6 +355,7 @@
     calc.addEventListener('input',function(){if(!used){used=true;send('calculator_use',{});}});
     calc.addEventListener('change',function(){if(!used){used=true;send('calculator_use',{});}});
   }
+  document.addEventListener('click',function(event){var a=event.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||h.indexOf('tel:')===0||h.indexOf('http')===0)return;send('internal_guide_click',{link_url:h});});
   document.addEventListener('click',function(event){
     var link=event.target.closest('a[href^="tel:"]');
     if(link)send('tel_click',{link_url:link.getAttribute('href')});
