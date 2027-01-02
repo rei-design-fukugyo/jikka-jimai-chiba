@@ -99,11 +99,11 @@
     <div class="wrap-narrow">
       <div class="caution-box">
         <p class="section-kicker">帰省中にする2つ</p>
-        <h2>年末年始に帰省する方へ</h2>
-        <p>帰省で実家を見て「そろそろ片付けないと」と感じても、その場で全部を決める必要はありません。年末年始は市の窓口や清掃施設が休みになる期間があるため、処分の手続きは年明けに回し、帰省中は次の2つだけ済ませておくと、年明けの動き出しが速くなります。</p>
+        <h2>帰省中に確認する2つのこと</h2>
+        <p>帰省で実家を見て「そろそろ片付けないと」と感じても、その場で全部を決める必要はありません。年末年始など市の窓口や清掃施設が休みになる期間は処分の手続きを後に回し、帰省中は次の2つだけ済ませておくと、動き出しが速くなります。</p>
         <div class="info-grid">
           <article class="info-card">
-            <h3>撮っておく写真3か所</h3>
+            <h3>撮っておく写真（基本の3か所＋余裕があれば）</h3>
             <ul>
               <li>部屋ごとの全体（物の量が分かる引きの写真）</li>
               <li>大型家具・家電の型番やサイズが分かる写真</li>
@@ -555,6 +555,7 @@
     calc.addEventListener('input',function(){if(!used){used=true;send('calculator_use',{});}});
     calc.addEventListener('change',function(){if(!used){used=true;send('calculator_use',{});}});
   }
+  document.addEventListener('click',function(event){var a=event.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||h.indexOf('tel:')===0||h.indexOf('http')===0)return;send('internal_guide_click',{link_url:h});});
   document.addEventListener('click',function(event){
     var link=event.target.closest('a[href^="tel:"]');
     if(link)send('tel_click',{link_url:link.getAttribute('href')});
