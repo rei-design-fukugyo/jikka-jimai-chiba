@@ -41,11 +41,14 @@
       <span class="logo-sub">千葉県の実家じまい・遺品整理の進め方</span>
       <span class="logo-name">実家じまい千葉</span>
     </a>
-    <nav class="site-nav" aria-label="サイト内メニュー">
+    <div class="header-right">
+      <nav class="site-nav" aria-label="サイト内メニュー">
       <a href="../#steps">着手順</a>
       <a href="../#areas">対応エリア</a>
       <a href="../#costs">費用の目安</a>
-    </nav>
+      </nav>
+      <button type="button" class="font-toggle" id="fontToggle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4l6 16"/><path d="M6.2 14h7.6"/><path d="M19 8v8"/><path d="M15 12h8"/></svg><span id="fontToggleLabel">文字：大</span></button>
+    </div>
   </div>
 </header>
 
@@ -106,5 +109,17 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var btn=document.getElementById('fontToggle');
+  var label=document.getElementById('fontToggleLabel');
+  if(!btn||!label)return;
+  btn.addEventListener('click',function(){
+    var large=document.documentElement.classList.toggle('font-large');
+    btn.setAttribute('aria-pressed',String(large));
+    label.textContent=large?'文字：標準':'文字：大';
+  });
+})();
+</script>
 </body>
 </html>
