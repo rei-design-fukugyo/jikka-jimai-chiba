@@ -51,6 +51,7 @@
       <nav class="site-nav" aria-label="サイト内メニュー">
         <a href="../../#steps">着手順</a>
         <a href="../"><span class="nav-long">野田市の実家じまい</span><span class="nav-short">野田市</span></a>
+        <a href="../../#areas">対応エリア</a>
         <a href="../../#costs">費用の目安</a>
       </nav>
       <button type="button" class="font-toggle" id="fontToggle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4l6 16"/><path d="M6.2 14h7.6"/><path d="M19 8v8"/><path d="M15 12h8"/></svg><span id="fontToggleLabel">文字：大</span></button>
@@ -224,7 +225,7 @@
           </ul>
         </div>
         <div class="ad-card">
-          <h3>許可業者とあわせて「整理作業の相場」を比べるなら</h3><ul class="pr-points"><li>家庭ごみの運搬だけなら、公式一覧の許可業者へ直接問い合わせるのが確実です。仕分けや大型家具の運び出しまで含める場合は、作業込みの見積もりを比べる比較先として遺品整理110番も使えます。上の確認質問リストで、運搬・処分の担当会社と許可を確認してください。</li><li>※遺品整理110番は作業会社そのものではなく、加盟店から地域の業者を手配する<strong>紹介型の相談窓口</strong>です。紹介先が野田市の家庭系許可業者である保証はありません。</li></ul><span class="ad-pr">PR・広告</span>
+          <h3>許可業者とあわせて「整理作業の相場」を比べるなら</h3><ul class="pr-points"><li>家庭ごみの運搬だけなら、公式一覧の許可業者へ直接問い合わせるのが確実です。仕分けや大型家具の運び出しまで含める場合は、作業込みの見積もりを比べる比較先として遺品整理110番も使えます。上の確認質問リストで、運搬・処分の担当会社と許可を確認してください。</li><li>※遺品整理110番は作業会社そのものではなく、加盟店から地域の業者を手配する<strong>紹介型の相談窓口</strong>です。紹介先が野田市の家庭系許可業者である保証はありません。</li></ul><span class="pr-label">PR・広告</span>
           <div class="btn-row">
             <a class="btn btn-primary" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" target="_blank" rel="noopener noreferrer sponsored" data-affiliate-program="ihin_seiri_110" data-affiliate-position="bottom">遺品整理110番で無料相談の内容を見る</a><img class="ad-pixel" border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" alt="">
           </div>
@@ -379,12 +380,6 @@
   document.querySelectorAll('.check-copy-btn').forEach(function(btn){
     btn.addEventListener('click',function(){send('checklist_copy',{button_id:btn.id||'unknown'});});
   });
-  var calc=document.getElementById('disposal-calculator');
-  if(calc){
-    var used=false;
-    calc.addEventListener('input',function(){if(!used){used=true;send('calculator_use',{});}});
-    calc.addEventListener('change',function(){if(!used){used=true;send('calculator_use',{});}});
-  }
   document.addEventListener('click',function(event){var a=event.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||h.indexOf('tel:')===0||h.indexOf('http')===0)return;send('internal_guide_click',{link_url:h});});
   document.addEventListener('click',function(event){
     var link=event.target.closest('a[href^="tel:"]');
