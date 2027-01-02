@@ -87,7 +87,7 @@
         <p>帰省で実家を見て「そろそろ片付けないと」と感じても、その場で全部を決める必要はありません。柏市は旧柏地域と旧沼南地域で粗大ごみの申込先・料金・持ち込み先が異なるため、まず実家がどちらの地域かを確認し、帰省中は次の2つだけ済ませておくと動き出しが速くなります。</p>
         <div class="info-grid">
           <article class="info-card">
-            <h3>撮っておく写真3か所</h3>
+            <h3>撮っておく写真（基本の3か所＋余裕があれば）</h3>
             <ul>
               <li>部屋ごとの全体（物の量が分かる引きの写真）</li>
               <li>大型家具・家電の型番やサイズが分かる写真</li>
@@ -370,7 +370,7 @@
 <section class="section">
     <div class="wrap-narrow">
       <h2>出典・確認先</h2>
-      <ul class="sources-list"><li><a href="https://www.city.kashiwa.lg.jp/" target="_blank" rel="noopener noreferrer">柏市公式サイト</a>（粗大ごみ・持ち込み・許可業者・補助制度の各ページ、2026年12月31日確認）</li><li>山本産業（旧柏地域・粗大ごみ申込）<a href="tel:0471321878">04-7132-1878</a>／クリーンセンターしらさぎ（旧沼南地域）<a href="tel:0471935389">04-7193-5389</a>／北部クリーンセンター <a href="tel:0471317900">04-7131-7900</a></li></ul>
+      <ul class="sources-list"><li><a href="https://www.city.kashiwa.lg.jp/haikibutsuseisaku/jigyosha/gomi/jigyokehaikibutsu.html" target="_blank" rel="noopener noreferrer">柏市公式サイト：事業系廃棄物・許可業者一覧</a>（粗大ごみ・持ち込み・補助制度の各ページも参照、2026年12月31日確認）</li><li>山本産業（旧柏地域・粗大ごみ申込）<a href="tel:0471321878">04-7132-1878</a>／クリーンセンターしらさぎ（旧沼南地域）<a href="tel:0471935389">04-7193-5389</a>／北部クリーンセンター <a href="tel:0471317900">04-7131-7900</a></li></ul>
       <p class="sub">本ページは2026年12月31日に確認した公式情報に基づく一般的な整理です。制度や受付状況は変わる場合があるため、申し込み前に公式サイト・窓口で最新の内容をご確認ください。</p>
     </div>
   </section>
@@ -491,6 +491,7 @@
     calc.addEventListener('input',function(){if(!used){used=true;send('calculator_use',{});}});
     calc.addEventListener('change',function(){if(!used){used=true;send('calculator_use',{});}});
   }
+  document.addEventListener('click',function(event){var a=event.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||h.indexOf('tel:')===0||h.indexOf('http')===0)return;send('internal_guide_click',{link_url:h});});
   document.addEventListener('click',function(event){
     var link=event.target.closest('a[href^="tel:"]');
     if(link)send('tel_click',{link_url:link.getAttribute('href')});
