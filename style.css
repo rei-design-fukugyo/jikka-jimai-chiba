@@ -216,7 +216,7 @@ strong{color:var(--ink)}
   margin-top:24px;border-radius:18px;padding:28px;color:#fff;position:relative;
   background:linear-gradient(140deg,var(--teal),#1299A6);
 }
-.ad-pr{
+.ad-card .pr-label,.ad-pr{
   display:inline-block;font-size:.71875rem;font-weight:800;letter-spacing:.1em;
   background:rgba(255,255,255,.2);border-radius:999px;padding:3px 12px;margin-bottom:12px;
 }
