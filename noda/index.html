@@ -51,6 +51,7 @@
       <nav class="site-nav" aria-label="サイト内メニュー">
         <a href="../#steps">着手順</a>
         <a href="./"><span class="nav-long">野田市の実家じまい</span><span class="nav-short">野田市</span></a>
+        <a href="../#areas">対応エリア</a>
         <a href="../#costs">費用の目安</a>
       </nav>
       <button type="button" class="font-toggle" id="fontToggle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4l6 16"/><path d="M6.2 14h7.6"/><path d="M19 8v8"/><path d="M15 12h8"/></svg><span id="fontToggleLabel">文字：大</span></button>
@@ -260,7 +261,7 @@
       </script>
 <aside class="mid-pr" aria-label="広告">
         <span class="pr-label">PR・広告</span>
-        <p class="mid-pr-title">まず「作業費のたたき台」を取りたい方へ</p><ul class="pr-points"><li>大型家財や部屋ごとの仕分けまで含めた相場感を知りたい場合は、見積もりを比べて予算のたたき台を作るのが近道です。下の電話前確認質問リストを手元に置いて聞けば、条件をそろえて比べられます。</li><li>※遺品整理110番は作業会社そのものではなく、加盟店から地域の業者を手配する<strong>紹介型の相談窓口</strong>です。紹介先が野田市の家庭系許可業者とは限らないため、見積もり時に運搬・処分の担当と許可の確認方法を聞いてください。</li><li>※この窓口は遺品整理の見積もり相談用です。不用品回収単体の相談には使わないでください。リンク先は広告主のサイトです。</li></ul><a class="btn btn-orange mid-pr-btn" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" target="_blank" rel="noopener noreferrer sponsored" data-affiliate-program="ihin_seiri_110" data-affiliate-position="mid">遺品整理110番で無料相談の内容を見る</a>
+        <p class="mid-pr-title">まず「作業費のたたき台」を取りたい方へ</p><ul class="pr-points"><li>大型家財や部屋ごとの仕分けまで含めた相場感を知りたい場合は、見積もりを比べて予算のたたき台を作るのが近道です。下の電話前確認質問リストを手元に置いて聞けば、条件をそろえて比べられます。</li><li>※遺品整理110番は作業会社そのものではなく、加盟店から地域の業者を手配する<strong>紹介型の相談窓口</strong>です。紹介先が野田市の家庭系許可業者とは限らないため、見積もり時に運搬・処分の担当と許可の確認方法を聞いてください。 ※この窓口は遺品整理の見積もり相談用です。不用品回収単体の相談には使わないでください。リンク先は広告主のサイトです。</li></ul><a class="btn btn-orange mid-pr-btn" href="https://px.a8.net/svt/ejp?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" target="_blank" rel="noopener noreferrer sponsored" data-affiliate-program="ihin_seiri_110" data-affiliate-position="mid">遺品整理110番で無料相談の内容を見る</a>
         <img class="ad-pixel" border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BIXKI+FFHHQA+39GM+5MIDPE" alt="">
       </aside>
 
@@ -530,8 +531,8 @@
   ].join('\n');
   btn.addEventListener('click',function(){
     if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(function(){btn.textContent='コピーしました';});
-    }
+      navigator.clipboard.writeText(text).then(function(){btn.textContent='コピーしました';}).catch(function(){btn.textContent='コピーできませんでした';});
+    }else{btn.textContent='コピーできませんでした';}
   });
 })();
 </script>
