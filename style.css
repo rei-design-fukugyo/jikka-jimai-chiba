@@ -387,6 +387,9 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,summary:focus-visible,in
 .mid-pr .pr-label{display:inline-block;font-size:.72rem;font-weight:700;color:#9A5B00;border:1px solid #9A5B00;border-radius:999px;padding:2px 10px;margin-bottom:8px}
 .mid-pr-title{font-size:1.05rem;font-weight:800;margin:0 0 6px}
 .mid-pr-text{margin:0 0 14px;line-height:1.7}
+.pr-points{margin:0 0 14px;padding-left:1.25em;line-height:1.7}
+.pr-points li{margin:4px 0}
+.branch-card .pr-points{font-size:.90625rem;color:var(--ink-soft)}
 .mid-pr-btn{display:inline-block}
 .sp-fixed-cta{display:none}
 @media(max-width:720px){
