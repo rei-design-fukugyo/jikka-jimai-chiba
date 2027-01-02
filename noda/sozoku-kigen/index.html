@@ -397,6 +397,7 @@
     calc.addEventListener('input',function(){if(!used){used=true;send('calculator_use',{});}});
     calc.addEventListener('change',function(){if(!used){used=true;send('calculator_use',{});}});
   }
+  document.addEventListener('click',function(event){var a=event.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||h.indexOf('tel:')===0||h.indexOf('http')===0)return;send('internal_guide_click',{link_url:h});});
   document.addEventListener('click',function(event){
     var link=event.target.closest('a[href^="tel:"]');
     if(link)send('tel_click',{link_url:link.getAttribute('href')});
